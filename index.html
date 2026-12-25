@@ -1,6 +1,58 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Soccer Prep Helper | Demo</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body>
-<header><a class="brand" href="#">⚽ Soccer Prep Helper</a><nav><a href="#story">My story</a><a href="#training">Training</a></nav></header>
-<main><section class="hero"><span class="badge">YOUTH SOCCER • DEMO</span><h1>Every player has<br>a next step.</h1><p>Build confidence, practice your skills and enjoy the game.</p><a class="button" href="#training">Find your training focus →</a></section>
-<section id="story" class="panel"><h2>My soccer journey</h2><p>This is a placeholder for the student's own story: what inspired him to play, challenges he faced, and what he learned along the way.</p><blockquote>Progress is about learning, not just winning.</blockquote></section>
-<section id="training" class="panel"><h2>Find your training focus</h2><p>Choose your age group and position to see example practice ideas.</p><form id="planner"><div class="fields"><label>Age group<select id="age" required><option value="">Select age group</option><option value="8">8–10 years</option><option value="11">11–13 years</option><option value="14">14–17 years</option></select></label><label>Position<select id="position" required><option value="">Select position</option><option value="goalkeeper">Goalkeeper</option><option value="defender">Defender</option><option value="midfielder">Midfielder</option><option value="forward">Forward</option></select></label></div><button class="button" type="submit">Show my focus</button></form><div id="results" aria-live="polite" hidden><h3 id="result-title"></h3><p id="age-tip"></p><ul id="skills"></ul><a id="videos" target="_blank" rel="noopener noreferrer">Explore training videos on YouTube ↗</a><p class="small">Example suggestions only. Ask your coach for guidance and choose age-appropriate videos with a parent.</p></div></section></main><footer>Soccer Prep Helper • Learning prototype • No personal information collected by this site.</footer></body></html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Soccer Prep Helper | Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header><a class="brand" href="#">⚽ Soccer Prep Helper</a>
+        <nav><a href="#story">My story</a><a href="#training">Training</a></nav>
+    </header>
+    <main>
+        <section class="hero"><span class="badge">YOUTH SOCCER • DEMO</span>
+            <h1>Every player has<br>a next step.</h1>
+            <p>Build confidence, practice your skills and enjoy the game.</p><a class="button" href="#training">Find
+                your training focus →</a>
+        </section>
+        <section id="story" class="panel">
+            <h2>My soccer journey</h2>
+            <p>This is a placeholder for the student's own story: what inspired him to play, challenges he faced, and
+                what he learned along the way.</p>
+            <blockquote>Progress is about learning, not just winning.</blockquote>
+        </section>
+        <section id="training" class="panel">
+            <h2>Find your training focus</h2>
+            <p>Choose your age group and position to see example practice ideas.</p>
+            <form id="planner">
+                <div class="fields"><label>Age group<select id="age" required>
+                            <option value="">Select age group</option>
+                            <option value="8">8–10 years</option>
+                            <option value="11">11–13 years</option>
+                            <option value="14">14–17 years</option>
+                        </select></label><label>Position<select id="position" required>
+                            <option value="">Select position</option>
+                            <option value="goalkeeper">Goalkeeper</option>
+                            <option value="defender">Defender</option>
+                            <option value="midfielder">Midfielder</option>
+                            <option value="forward">Forward</option>
+                        
+            </form>
+            <div id="results" aria-live="polite" hidden>
+                <h3 id="result-title"></h3>
+                <p id="age-tip"></p>
+                <ul id="skills"></ul><a id="videos" target="_blank" rel="noopener noreferrer">Explore training videos on
+                    YouTube ↗</a>
+                <p class="small">Example suggestions only. Ask your coach for guidance and choose age-appropriate videos
+                    with a parent.</p>
+            </div>
+        </section>
+    </main>
+    <footer>Soccer Prep Helper • Learning prototype • No personal information collected by this site.</footer>
+</body>
+
+</html>
