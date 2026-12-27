@@ -8,6 +8,7 @@ text-decoration: underline 4px blue wavy;
 text-decoration-skip-ink: none;
 }
 p{
+    background-color: aquamarine;
     font-weight: 700;
     line-height: 2;
 font-style:italic;
