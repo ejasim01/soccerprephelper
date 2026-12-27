@@ -9,4 +9,7 @@ text-decoration: underline 4px blue wavy;
 p{
     font-weight: 700;
     line-height: 2;
+font-style:italic;
+text-transform: uppercase;
+text-decoration: underline 4px blue wavy;
 }
