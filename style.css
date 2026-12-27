@@ -10,8 +10,8 @@ text-decoration-skip-ink: none;
 }
 
 p{
-    background-color: aquamarine;
-    padding-block:5px;
+    background-color: rgb(51, 27, 210);
+    padding-block:100%;
     font-weight: 700;
     line-height: 2;
 font-style:italic;
