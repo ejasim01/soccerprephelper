@@ -31,7 +31,7 @@ a{
 }
 
 .nav-menu{
-    display: none;
+    display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 60px;
@@ -82,7 +82,7 @@ a{
          transform: translateY(-8px) rotate(-45deg);
     }
     .nav-menu{
-        display: flexf;
+        display: flex;
         position:fixed;
         left: -100%;
         top: 70px;
