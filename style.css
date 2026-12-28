@@ -103,7 +103,7 @@ a{
     }
 
     .nav-menu.active{
-        Left: 0;
+        left: 0;
     }
 }
 p{
