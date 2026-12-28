@@ -80,7 +80,7 @@ a{
     .hamburger.active .bar:nth-child(2){
         transform: translate(8px) rotate(45deg);
     }
-    .hamburger.active .bar:nth-child(5){
+    .hamburger.active .bar:nth-child(4){
         transform: translate(-8px) rotate(-45deg);
     }
     hamburger.active .bar:nth-child(5){
