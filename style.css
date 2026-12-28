@@ -53,7 +53,7 @@ a{
 
 
 .hamburger{
-    display: none;
+    display: block;
     cursor: pointer;
 }
 
@@ -82,8 +82,8 @@ a{
          transform: translateY(-8px) rotate(-45deg);
     }
     .nav-menu{
-        display: flex;
-        position:fixed;
+        display: none;
+        position:absolute;
         left: -100%;
         top: 70px;
         gap: 0;
@@ -96,6 +96,7 @@ a{
 
     .nav-item{
         margin: 16px 0;
+        list-style: none;
     }
 
     .nav-menu.active{
