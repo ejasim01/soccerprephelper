@@ -38,6 +38,18 @@ a{
     gap: 60px;
 }
 
+.nav-branding{
+    font-size: 2rem;
+}
+
+.nav-link{
+    transition: 0.7s ease;
+}
+
+.nav-link:hover{
+    color: rgb(47, 47, 242);
+}
+
 p{
     background-color: rgb(51, 27, 210);
     font-weight: 700;
