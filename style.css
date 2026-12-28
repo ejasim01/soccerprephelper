@@ -49,6 +49,22 @@ a{
     color: rgb(47, 47, 242);
 }
 
+.hamburger{
+    display: none;
+    cursor: pointer;
+}
+
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: rgba(255, 255, 255, 0.847);
+}
+
+
 p{
     background-color: rgb(51, 27, 210);
     font-weight: 700;
