@@ -83,6 +83,11 @@ a{
     }
     .nav-menu{
         positin:fixed;
+        left: -100%;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        background-color: rgba(13, 12, 12, 0.874);
     }
 }
 p{
