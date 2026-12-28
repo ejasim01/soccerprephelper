@@ -76,7 +76,7 @@ a{
         opacity: 0;
     }
     .hamburger.active .bar:nth-child(1){
-        transform: translate(8px) rotate(45deg);
+        transform: translateY(8px) rotate(45deg);
     .hamburger.active .bar:nth-child(2){
         opacity: 0;
     }
@@ -84,7 +84,7 @@ a{
         opacity: 0;
     }
     hamburger.active .bar:nth-child(5){
-        transform: translate(-8px) rotate(-45deg);
+        transform: translateY(-8px) rotate(-45deg);
     }}
     .nav-menu{
         position:fixed;
