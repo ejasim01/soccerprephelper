@@ -85,7 +85,7 @@ a{
     }
     hamburger.active .bar:nth-child(5){
         transform: translateY(-8px) rotate(-45deg);
-    }}
+    }
     .nav-menu{
         position:fixed;
         left: -100%;
@@ -105,7 +105,7 @@ a{
     .nav-menu.active{
         left: 0;
     }
-}
+}}
 p{
     background-color: rgb(51, 27, 210);
     font-weight: 700;
