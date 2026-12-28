@@ -87,7 +87,7 @@ a{
         transform: translate(-8px) rotate(-45deg);
     }}
     .nav-menu{
-        positin:fixed;
+        position:fixed;
         Left: -100%;
         top: 70px;
         gap: 0;
