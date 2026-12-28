@@ -99,12 +99,11 @@ a{
         display: flex;
     }
 p{
-    background-color: rgb(51, 27, 210);
+    background-color: color  rgba(104, 190, 240, 0.874);;
     font-weight: 700;
     line-height: 2;
-font-style:italic;
-text-transform: uppercase;
-text-decoration: underline 4px blue wavy;
-text-decoration-skip-ink: none;
-text-align: end;
+font-style:normal;
+text-transform: normal;
+text-decoration-skip-ink: all;
+text-align: start;
 }
