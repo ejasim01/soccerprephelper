@@ -78,17 +78,17 @@ a{
     .hamburger.active .bar:nth-child(1){
         transform: translate(8px) rotate(45deg);
     .hamburger.active .bar:nth-child(2){
-        transform: translate(8px) rotate(45deg);
+        opacity: 0;
     }
     .hamburger.active .bar:nth-child(4){
-        transform: translate(-8px) rotate(-45deg);
+        opacity: 0;
     }
     hamburger.active .bar:nth-child(5){
         transform: translate(-8px) rotate(-45deg);
     }}
     .nav-menu{
         positin:fixed;
-        left: -100%;
+        Left: -100%;
         top: 70px;
         gap: 0;
         flex-direction: column;
