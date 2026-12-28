@@ -67,6 +67,24 @@ a{
     background-color: rgba(255, 255, 255, 0.847);
 }
 
+@media(max-width:768px){
+    .hamburger{
+        display: block;
+    }
+
+    .hamburger.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1){
+        transform: translate(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3){
+        transform: translate(-8px) rotate(-45deg);
+    }
+    .nav-menu{
+        positin:fixed;
+    }
+}
 p{
     background-color: rgb(51, 27, 210);
     font-weight: 700;
