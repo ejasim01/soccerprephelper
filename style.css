@@ -30,12 +30,7 @@ a{
     padding: 0 24px;
 }
 
-.nav-menu{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 60px;
-}
+
 
 .nav-branding{
     font-size: 2rem;
@@ -67,7 +62,6 @@ a{
     background-color: rgba(255, 255, 255, 0.847);
 }
 
-@media(max-width:768px){
     .hamburger{
         display: block;
     }
@@ -83,8 +77,8 @@ a{
     }
     .nav-menu{
         display: none;
-        position:absolute;
-        left: -100%;
+        position:fixed;
+        left: 0;
         top: 70px;
         gap: 0;
         flex-direction: column;
@@ -92,6 +86,7 @@ a{
         width: 100%;
         text-align: center;
         transition: 0.3s;
+        z-index: 1000;
     }
 
     .nav-item{
@@ -100,9 +95,8 @@ a{
     }
 
     .nav-menu.active{
-        left: 0;
+        display: flex;
     }
-}
 p{
     background-color: rgb(51, 27, 210);
     font-weight: 700;
