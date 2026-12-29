@@ -98,12 +98,17 @@ a{
     .nav-menu.active{
         display: flex;
     }
-p{
+ .block{
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+    top: 30px;
+    p{
     background-color: color  rgba(104, 190, 240, 0.874);;
     font-weight: 700;
     line-height: 2;
-font-style:normal;
-text-transform: normal;
-text-decoration-skip-ink: all;
-text-align: start;
-}
+    font-style:normal;
+    text-transform: normal;
+    text-decoration-skip-ink: all;
+    text-align: start;
+}}
