@@ -102,12 +102,9 @@ a{
     .nav-menu.active{
         display: flex;
     }
- .block{
-    position: relative;
-    width: fit-content;
-    height: fit-content;
-    top: 30px;
+
     p{
+    margin-left: 100px;
     background-color: color  rgba(104, 190, 240, 0.874);;
     font-weight: 700;
     line-height: 2;
@@ -115,4 +112,4 @@ a{
     text-transform: normal;
     text-decoration-skip-ink: all;
     text-align: start;
-}}
+}
